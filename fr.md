@@ -1,6 +1,6 @@
 # KingZ : tes données
 
-[English](en.md)
+[English](en.md) · [Conditions d'utilisation](terms-fr.md)
 
 KingZ est le bot privé du serveur Discord KingZ. Il n'est pas officiel et n'a aucun lien avec Discord ni avec les créateurs de ROB RUN.
 
