@@ -1,4 +1,4 @@
-# KingZBot
+# KingZ
 
 What the bot keeps about you, for how long, and how to have it deleted.
 

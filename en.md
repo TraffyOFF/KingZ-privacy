@@ -1,8 +1,8 @@
-# KingZBot: your data
+# KingZ: your data
 
 [Français](fr.md)
 
-KingZBot is the private bot of the KingZ Discord server. It is unofficial and not affiliated with Discord or the makers of ROB RUN.
+KingZ is the private bot of the KingZ Discord server. It is unofficial and not affiliated with Discord or the makers of ROB RUN.
 
 *Last updated: December 31, 2026.*
 
@@ -38,7 +38,7 @@ If you come back within 90 days, you get back what was left of your record.
 
 ## Seeing or deleting your data
 
-Send the Chef a direct message on Discord. You can also use the [Issues](https://github.com/TraffyOFF/KingZBot-privacy/issues) tab of this page, with a GitHub account: it is public, do not post anything personal there.
+Send the Chef a direct message on Discord. You can also use the [Issues](https://github.com/TraffyOFF/KingZ-privacy/issues) tab of this page, with a GitHub account: it is public, do not post anything personal there.
 
 A sanction may be kept if it is still needed to protect the server.
 

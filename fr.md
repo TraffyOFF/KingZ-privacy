@@ -1,8 +1,8 @@
-# KingZBot : tes données
+# KingZ : tes données
 
 [English](en.md)
 
-KingZBot est le bot privé du serveur Discord KingZ. Il n'est pas officiel et n'a aucun lien avec Discord ni avec les créateurs de ROB RUN.
+KingZ est le bot privé du serveur Discord KingZ. Il n'est pas officiel et n'a aucun lien avec Discord ni avec les créateurs de ROB RUN.
 
 *Mis à jour le 31 décembre 2026.*
 
@@ -38,7 +38,7 @@ Si tu reviens avant 90 jours, tu retrouves ce qui restait de ta fiche.
 
 ## Voir ou effacer tes données
 
-Écris au Chef en privé sur Discord. Tu peux aussi passer par l'onglet [Issues](https://github.com/TraffyOFF/KingZBot-privacy/issues) de cette page, avec un compte GitHub : il est public, n'y mets rien de personnel.
+Écris au Chef en privé sur Discord. Tu peux aussi passer par l'onglet [Issues](https://github.com/TraffyOFF/KingZ-privacy/issues) de cette page, avec un compte GitHub : il est public, n'y mets rien de personnel.
 
 Une sanction peut être gardée si elle sert encore à protéger le serveur.
 
