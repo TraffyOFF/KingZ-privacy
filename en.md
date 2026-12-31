@@ -38,7 +38,7 @@ If you come back within 90 days, you get back what was left of your record.
 
 ## Seeing or deleting your data
 
-Send the Chef a direct message on Discord. You can also use the [Issues](https://github.com/TraffyOFF/KingZBot-confidentialite/issues) tab of this page, with a GitHub account: it is public, do not post anything personal there.
+Send the Chef a direct message on Discord. You can also use the [Issues](https://github.com/TraffyOFF/KingZBot-privacy/issues) tab of this page, with a GitHub account: it is public, do not post anything personal there.
 
 A sanction may be kept if it is still needed to protect the server.
 

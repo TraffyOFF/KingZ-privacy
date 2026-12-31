@@ -38,7 +38,7 @@ Si tu reviens avant 90 jours, tu retrouves ce qui restait de ta fiche.
 
 ## Voir ou effacer tes données
 
-Écris au Chef en privé sur Discord. Tu peux aussi passer par l'onglet [Issues](https://github.com/TraffyOFF/KingZBot-confidentialite/issues) de cette page, avec un compte GitHub : il est public, n'y mets rien de personnel.
+Écris au Chef en privé sur Discord. Tu peux aussi passer par l'onglet [Issues](https://github.com/TraffyOFF/KingZBot-privacy/issues) de cette page, avec un compte GitHub : il est public, n'y mets rien de personnel.
 
 Une sanction peut être gardée si elle sert encore à protéger le serveur.
 
