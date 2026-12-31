@@ -8,7 +8,7 @@ KingZBot est le bot privé du serveur Discord KingZ. Il n'est pas officiel et n'
 
 ## Ce que le bot garde
 
-- **Ton compte** : ton identifiant et ton pseudo Discord, tes dates d'arrivée et d'activité.
+- **Ton compte** : ton identifiant et ton pseudo Discord, tes dates d'arrivée et d'activité. Le bot garde la liste des membres présents pour annoncer un départ manqué pendant une panne.
 - **Ta candidature** : tes réponses, ton âge et ton compte Steam.
 - **Ta vie dans le clan** : ton grade, tes IDs de joueur, ta parcelle, tes absences, tes votes, tes conflits et tes raids.
 - **Ton activité** : ton nombre de messages et ton temps en vocal. Pour les compter, le bot ne garde pas ce que tu écris.
@@ -29,7 +29,7 @@ Le Chef et les Officiers, chacun selon son rôle. Les membres voient ce qui est 
 | --- | --- |
 | Salon de ta candidature | 24 heures au plus après la décision |
 | Réponses de ta candidature | 90 jours après la décision |
-| Votes, absences et parcelle | Effacés quand tu quittes le serveur, ou avant |
+| Votes, absences, parcelle et place dans la liste des présents | Effacés quand tu quittes le serveur, ou avant |
 | Le reste de ta fiche | 90 jours après ton départ du serveur |
 | Copies de secours | Les 30 dernières, une par jour |
 | Messages des journaux et des salons | Jusqu'à ce qu'un responsable les efface |
