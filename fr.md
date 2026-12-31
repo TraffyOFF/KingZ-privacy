@@ -31,7 +31,7 @@ Le Chef et les Officiers, chacun selon son rôle. Les membres voient ce qui est 
 | Réponses de ta candidature | 90 jours après la décision |
 | Votes, absences, parcelle et place dans la liste des présents | Effacés quand tu quittes le serveur, ou avant |
 | Le reste de ta fiche | 90 jours après ton départ du serveur |
-| Copies de secours | Les 30 dernières, une par jour |
+| Copies de secours, avec les comptes bannis (identifiant et raison) | Les 30 dernières, une par jour |
 | Messages des journaux et des salons | Jusqu'à ce qu'un responsable les efface |
 
 Si tu reviens avant 90 jours, tu retrouves ce qui restait de ta fiche.

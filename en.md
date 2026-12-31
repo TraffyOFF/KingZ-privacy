@@ -31,7 +31,7 @@ The Chef (the clan leader) and the Officers, each according to their role. Membe
 | Your application answers | 90 days after the decision |
 | Votes, absences, plot and your entry in the list of current members | Deleted when you leave the server, or earlier |
 | The rest of your record | 90 days after you leave the server |
-| Backups | The last 30, one per day |
+| Backups, including banned accounts (ID and reason) | The last 30, one per day |
 | Messages in logs and channels | Until server staff delete them |
 
 If you come back within 90 days, you get back what was left of your record.
